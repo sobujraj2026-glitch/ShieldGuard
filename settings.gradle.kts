@@ -12,6 +12,5 @@ dependencyResolutionManagement {
         mavenCentral()
     }
 }
-
-rootProject.name = "ShieldGuard"
+rootProject.name = "ScanSF"
 include(":app")

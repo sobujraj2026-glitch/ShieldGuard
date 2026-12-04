@@ -1,18 +1,30 @@
-# ShieldGuard (v0.1.0)
+# ScanSF
 
-On-device Android DNS tracker, ad, and scam/phishing blocker built with Kotlin & Jetpack Compose.
+ScanSF is a document scanner Android app.
 
-## Features in v0.1.0
-- Local on-device DNS filtering (`VpnService`, no remote servers, routes only DNS traffic).
-- AMOLED dark Material 3 UI (`Overview`, `Apps`, `Settings`).
-- Pre-paused Bangladeshi MFS apps (`bKash`, `Nagad`, `Rocket`) + **Pause 10 min** auto-resume button.
-- Built-in starter blocklist (Google Firebase/Analytics, Meta Pixel, AppsFlyer, Unity Ads, Microsoft telemetry, fake bKash/Nagad phishing heuristics).
-- Friendly pre-permission explanation dialog ("On-Device Privacy Shield" instead of scary VPN wording).
-- Automatic cloud APK build via GitHub Actions (`.github/workflows/build.yml`).
+## Version 1.2
+- UI redesign matching the approved ScanSF preview style: green header, cards and rounded buttons
+- Scan with camera and import image from gallery
+- ID Card mode: front and back on one page
+- Rotate, Original, Grayscale, Black & White and Color enhance modes
+- Brightness and contrast sliders
+- Draw a signature and place it on the page
+- Delete a page before creating the PDF
+- Name the PDF before saving
+- Multi-page PDF creation
+- English OCR with copy button
+- Search, open, share, rename and delete saved PDFs
 
-## How to Build APK on GitHub (No Android Studio Needed)
-1. Create a new repository on GitHub (e.g. `ShieldGuard`).
-2. Extract this ZIP and upload all files (including `.github/workflows/build.yml`) to the repository root.
-3. Open the **Actions** tab on GitHub — the workflow **Build ShieldGuard APK** will run automatically.
-4. Once green, open the workflow run and download **`shieldguard-v0.1.0-debug-apk`** under **Artifacts**.
-5. Unzip and install `app-debug.apk` on your Android 10+ phone.
+## Build with GitHub
+1. Upload the project files to the GitHub repository.
+2. Open the Actions tab.
+3. Run "Build ScanSF APK" or push to the main branch.
+4. Download the ScanSF-debug-apk artifact.
+5. Install app-debug.apk on an Android phone for testing.
+
+## Next steps
+- Bengali OCR
+- Auto crop and perspective correction
+- Document detail and settings screens
+- PDF password and Google Drive backup
+- Release build for distribution
